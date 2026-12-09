@@ -1,0 +1,20 @@
+{
+  "purpose": "Post-submission controls on the existing identity held-out cohort",
+  "hardware": "One NVIDIA GeForce RTX 3090",
+  "base_configuration": "configs/llm_formal_rag.yaml",
+  "learning_seeds": [17, 42, 2026],
+  "training_arms": ["full identity", "732 identity training solutes"],
+  "questions_per_training_view": 10000,
+  "optimizer_steps_per_formal_fit": 625,
+  "checkpoint_selection": "Select the best validation-loss checkpoint from checks every 125 steps. Patience is six checks, so both training-size conditions receive 625 steps.",
+  "inference_retrieval": "condition",
+  "inference_batch_size": 12,
+  "validation_pilot": "16 optimizer updates with 256 training questions and 48 validation questions",
+  "scored_test_inputs": "All 4546 original sourceqa identity questions with the original condition- and solute-macro grader",
+  "controls": {
+    "canonical": "Canonical isomeric solute and candidate SMILES before retrieval. Sort candidates by canonical SMILES, reassign positional labels and map predictions back to the original labels.",
+    "consistency_subset": "Fixed label-independent sample of 512 original questions from the existing identity test view. Evaluate raw order reversal and equivalent SMILES. Audit equality of canonical prompts under both transformations and reuse each identical prompt's greedy output.",
+    "ensemble": "On the same 512 questions, independently produce two sets of five randomized isomeric SMILES. Require at least three valid votes per set. Pool valid pair choices by plurality and valid complete rankings by mean position. Break ties by canonical solvent SMILES, with TIE ordered last."
+  },
+  "interpretation": "Revision experiments with new fits and a previously evaluated test cohort. Per-run manifests bind input files and the new adapter before test inference. No test outcomes select configurations or fits."
+}

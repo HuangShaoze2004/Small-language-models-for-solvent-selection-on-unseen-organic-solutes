@@ -1,0 +1,13 @@
+protocol,data_tag,method,task,metric,value,ci_low,ci_high,solute_count,runs,seed_sd,run_ids
+identity,sourceqa,Solvent-only prior,pair,pair_accuracy,0.5790580470758543,0.5273187253255591,0.6288174140644409,124,1,,revision_identity_solvent_prior
+identity,sourceqa,Solvent-only prior,rank,top1,0.6289761400947458,0.5488406341736728,0.7042694424590108,103,1,,revision_identity_solvent_prior
+identity,sourceqa,Solvent-only prior,rank,regret,0.27779167768778046,0.19755195555213823,0.37225244501775734,103,1,,revision_identity_solvent_prior
+identity,sourceqa,Uniform random,pair,pair_accuracy,0.33333333333333337,0.33333333333333337,0.33333333333333337,124,1,,revision_identity_uniform_random
+identity,sourceqa,Uniform random,rank,top1,0.29046692706029525,0.26526492879195984,0.3193357588642495,103,1,,revision_identity_uniform_random
+identity,sourceqa,Uniform random,rank,regret,0.8000901526752188,0.7115793243543558,0.8921509290852109,103,1,,revision_identity_uniform_random
+scaffold,strictqa,Solvent-only prior,pair,pair_accuracy,0.5711021803262564,0.5218438741811013,0.6197682244684556,124,1,,revision_scaffold_solvent_prior
+scaffold,strictqa,Solvent-only prior,rank,top1,0.6198588792792072,0.5389162231958377,0.6960300966934554,103,1,,revision_scaffold_solvent_prior
+scaffold,strictqa,Solvent-only prior,rank,regret,0.2771607667608519,0.19822390061885936,0.3658645228721764,103,1,,revision_scaffold_solvent_prior
+scaffold,strictqa,Uniform random,pair,pair_accuracy,0.33333333333333337,0.33333333333333337,0.33333333333333337,124,1,,revision_scaffold_uniform_random
+scaffold,strictqa,Uniform random,rank,top1,0.29046692706029525,0.26526492879195984,0.3193357588642495,103,1,,revision_scaffold_uniform_random
+scaffold,strictqa,Uniform random,rank,regret,0.8000901526752188,0.7115793243543558,0.8921509290852109,103,1,,revision_scaffold_uniform_random

@@ -25,6 +25,8 @@ Actual release checks: **73 software tests passed**, **74 rebuilt data files mat
 
 For the executed QLoRA environment, use `requirements.lock`. Chemprop 2.3.1 requires the separate `requirements-chemprop.lock` environment because its RDKit version differs. See [reproduction instructions](docs/REPRODUCTION.md).
 
+The [Chemical Papers revision guide](docs/REVISION.md) documents the supplemental reviewer controls and their reproduction commands.
+
 ## Repository map
 
 | Path | Purpose |

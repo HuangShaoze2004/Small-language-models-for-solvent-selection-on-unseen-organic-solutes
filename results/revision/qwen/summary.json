@@ -1,0 +1,950 @@
+{
+  "identity_732_17": {
+    "seed": 17,
+    "subset": "732",
+    "raw": {
+      "queries": 4546,
+      "solutes": 124,
+      "missing_predictions": 0,
+      "by_task": {
+        "pair": {
+          "solutes": 124,
+          "queries": 3089,
+          "tau_defined_queries": null,
+          "tau_defined_solutes": null,
+          "pair_accuracy": 0.6981700718294706,
+          "nontie_pair_accuracy": 0.762756931058899,
+          "top1": null,
+          "rank_tau": null,
+          "regret": 0.09880815971074705,
+          "covered": 1.0
+        },
+        "rank": {
+          "solutes": 103,
+          "queries": 1457,
+          "tau_defined_queries": 1457,
+          "tau_defined_solutes": 103,
+          "pair_accuracy": null,
+          "nontie_pair_accuracy": null,
+          "top1": 0.7273888567621375,
+          "rank_tau": 0.4852791735005734,
+          "regret": 0.1708077591649999,
+          "covered": 1.0
+        }
+      }
+    }
+  },
+  "identity_732_2026": {
+    "seed": 2026,
+    "subset": "732",
+    "raw": {
+      "queries": 4546,
+      "solutes": 124,
+      "missing_predictions": 0,
+      "by_task": {
+        "pair": {
+          "solutes": 124,
+          "queries": 3089,
+          "tau_defined_queries": null,
+          "tau_defined_solutes": null,
+          "pair_accuracy": 0.694278301370459,
+          "nontie_pair_accuracy": 0.7757236291176958,
+          "top1": null,
+          "rank_tau": null,
+          "regret": 0.0877382341676782,
+          "covered": 1.0
+        },
+        "rank": {
+          "solutes": 103,
+          "queries": 1457,
+          "tau_defined_queries": 1457,
+          "tau_defined_solutes": 103,
+          "pair_accuracy": null,
+          "nontie_pair_accuracy": null,
+          "top1": 0.7204588554722671,
+          "rank_tau": 0.520382759422136,
+          "regret": 0.1670042595243379,
+          "covered": 1.0
+        }
+      }
+    }
+  },
+  "identity_732_42": {
+    "seed": 42,
+    "subset": "732",
+    "raw": {
+      "queries": 4546,
+      "solutes": 124,
+      "missing_predictions": 0,
+      "by_task": {
+        "pair": {
+          "solutes": 124,
+          "queries": 3089,
+          "tau_defined_queries": null,
+          "tau_defined_solutes": null,
+          "pair_accuracy": 0.6880296383736744,
+          "nontie_pair_accuracy": 0.7706137469342424,
+          "top1": null,
+          "rank_tau": null,
+          "regret": 0.09557998912504732,
+          "covered": 1.0
+        },
+        "rank": {
+          "solutes": 103,
+          "queries": 1457,
+          "tau_defined_queries": 1457,
+          "tau_defined_solutes": 103,
+          "pair_accuracy": null,
+          "nontie_pair_accuracy": null,
+          "top1": 0.7019500367375919,
+          "rank_tau": 0.483888579094669,
+          "regret": 0.2046975229569955,
+          "covered": 1.0
+        }
+      }
+    }
+  },
+  "identity_full_17": {
+    "seed": 17,
+    "subset": "full",
+    "raw": {
+      "queries": 4546,
+      "solutes": 124,
+      "missing_predictions": 0,
+      "by_task": {
+        "pair": {
+          "solutes": 124,
+          "queries": 3089,
+          "tau_defined_queries": null,
+          "tau_defined_solutes": null,
+          "pair_accuracy": 0.6957828750812608,
+          "nontie_pair_accuracy": 0.7842012816846856,
+          "top1": null,
+          "rank_tau": null,
+          "regret": 0.09990515776458617,
+          "covered": 1.0
+        },
+        "rank": {
+          "solutes": 103,
+          "queries": 1457,
+          "tau_defined_queries": 1457,
+          "tau_defined_solutes": 103,
+          "pair_accuracy": null,
+          "nontie_pair_accuracy": null,
+          "top1": 0.7478093257637994,
+          "rank_tau": 0.5341398155422121,
+          "regret": 0.17111999042069798,
+          "covered": 1.0
+        }
+      }
+    },
+    "canonical": {
+      "queries": 4546,
+      "solutes": 124,
+      "missing_predictions": 0,
+      "by_task": {
+        "pair": {
+          "solutes": 124,
+          "queries": 3089,
+          "tau_defined_queries": null,
+          "tau_defined_solutes": null,
+          "pair_accuracy": 0.7061073692138479,
+          "nontie_pair_accuracy": 0.7987713873586914,
+          "top1": null,
+          "rank_tau": null,
+          "regret": 0.09543583412736145,
+          "covered": 1.0
+        },
+        "rank": {
+          "solutes": 103,
+          "queries": 1457,
+          "tau_defined_queries": 1457,
+          "tau_defined_solutes": 103,
+          "pair_accuracy": null,
+          "nontie_pair_accuracy": null,
+          "top1": 0.6956496294385105,
+          "rank_tau": 0.4703808545179842,
+          "regret": 0.22107069147381242,
+          "covered": 1.0
+        }
+      }
+    },
+    "consistency_accuracy": {
+      "raw": {
+        "queries": 512,
+        "solutes": 124,
+        "missing_predictions": 0,
+        "by_task": {
+          "pair": {
+            "solutes": 124,
+            "queries": 256,
+            "tau_defined_queries": null,
+            "tau_defined_solutes": null,
+            "pair_accuracy": 0.6814516129032258,
+            "nontie_pair_accuracy": 0.7831858407079646,
+            "top1": null,
+            "rank_tau": null,
+            "regret": 0.10363621234003455,
+            "covered": 1.0
+          },
+          "rank": {
+            "solutes": 103,
+            "queries": 256,
+            "tau_defined_queries": 256,
+            "tau_defined_solutes": 103,
+            "pair_accuracy": null,
+            "nontie_pair_accuracy": null,
+            "top1": 0.7103559870550161,
+            "rank_tau": 0.5137928378256684,
+            "regret": 0.1924582931597793,
+            "covered": 1.0
+          }
+        }
+      },
+      "canonical": {
+        "queries": 512,
+        "solutes": 124,
+        "missing_predictions": 0,
+        "by_task": {
+          "pair": {
+            "solutes": 124,
+            "queries": 256,
+            "tau_defined_queries": null,
+            "tau_defined_solutes": null,
+            "pair_accuracy": 0.6854838709677419,
+            "nontie_pair_accuracy": 0.7861356932153392,
+            "top1": null,
+            "rank_tau": null,
+            "regret": 0.096690831845231,
+            "covered": 1.0
+          },
+          "rank": {
+            "solutes": 103,
+            "queries": 256,
+            "tau_defined_queries": 256,
+            "tau_defined_solutes": 103,
+            "pair_accuracy": null,
+            "nontie_pair_accuracy": null,
+            "top1": 0.6779935275080906,
+            "rank_tau": 0.4604085955842486,
+            "regret": 0.2347139708571913,
+            "covered": 1.0
+          }
+        }
+      },
+      "ensemble_first": {
+        "queries": 512,
+        "solutes": 124,
+        "missing_predictions": 0,
+        "by_task": {
+          "pair": {
+            "solutes": 124,
+            "queries": 256,
+            "tau_defined_queries": null,
+            "tau_defined_solutes": null,
+            "pair_accuracy": 0.625,
+            "nontie_pair_accuracy": 0.7477876106194691,
+            "top1": null,
+            "rank_tau": null,
+            "regret": 0.10751919111329826,
+            "covered": 1.0
+          },
+          "rank": {
+            "solutes": 103,
+            "queries": 256,
+            "tau_defined_queries": 256,
+            "tau_defined_solutes": 103,
+            "pair_accuracy": null,
+            "nontie_pair_accuracy": null,
+            "top1": 0.6003236245954692,
+            "rank_tau": 0.36770582545799835,
+            "regret": 0.3030044541630463,
+            "covered": 1.0
+          }
+        }
+      },
+      "ensemble_second": {
+        "queries": 512,
+        "solutes": 124,
+        "missing_predictions": 0,
+        "by_task": {
+          "pair": {
+            "solutes": 124,
+            "queries": 256,
+            "tau_defined_queries": null,
+            "tau_defined_solutes": null,
+            "pair_accuracy": 0.6276881720430108,
+            "nontie_pair_accuracy": 0.7492625368731562,
+            "top1": null,
+            "rank_tau": null,
+            "regret": 0.11982057375861949,
+            "covered": 1.0
+          },
+          "rank": {
+            "solutes": 103,
+            "queries": 256,
+            "tau_defined_queries": 256,
+            "tau_defined_solutes": 103,
+            "pair_accuracy": null,
+            "nontie_pair_accuracy": null,
+            "top1": 0.605177993527508,
+            "rank_tau": 0.40509270314354684,
+            "regret": 0.2861808552068747,
+            "covered": 1.0
+          }
+        }
+      }
+    },
+    "raw_agreement": {
+      "candidate_order/pair": {
+        "solutes": 124,
+        "both_valid": 1.0,
+        "exact_agreement": 0.9045698924731183,
+        "top1_agreement": 0.9045698924731183,
+        "any_smiles_changed": 0.0,
+        "changed_smiles_fraction": 0.0
+      },
+      "candidate_order/rank": {
+        "solutes": 103,
+        "both_valid": 1.0,
+        "exact_agreement": 0.4368932038834951,
+        "top1_agreement": 0.8187702265372168,
+        "any_smiles_changed": 0.0,
+        "changed_smiles_fraction": 0.0
+      },
+      "equivalent_smiles/pair": {
+        "solutes": 124,
+        "both_valid": 1.0,
+        "exact_agreement": 0.7432795698924731,
+        "top1_agreement": 0.7432795698924731,
+        "any_smiles_changed": 1.0,
+        "changed_smiles_fraction": 0.9171146953405017
+      },
+      "equivalent_smiles/rank": {
+        "solutes": 103,
+        "both_valid": 1.0,
+        "exact_agreement": 0.2330097087378641,
+        "top1_agreement": 0.6262135922330098,
+        "any_smiles_changed": 1.0,
+        "changed_smiles_fraction": 0.9370685005393743
+      }
+    },
+    "canonical_agreement": {
+      "candidate_order/pair": {
+        "solutes": 124,
+        "both_valid": 1.0,
+        "exact_agreement": 1.0,
+        "top1_agreement": 1.0,
+        "any_smiles_changed": 0.0,
+        "changed_smiles_fraction": 0.0
+      },
+      "candidate_order/rank": {
+        "solutes": 103,
+        "both_valid": 1.0,
+        "exact_agreement": 1.0,
+        "top1_agreement": 1.0,
+        "any_smiles_changed": 0.0,
+        "changed_smiles_fraction": 0.0
+      },
+      "equivalent_smiles/pair": {
+        "solutes": 124,
+        "both_valid": 1.0,
+        "exact_agreement": 1.0,
+        "top1_agreement": 1.0,
+        "any_smiles_changed": 1.0,
+        "changed_smiles_fraction": 0.9171146953405017
+      },
+      "equivalent_smiles/rank": {
+        "solutes": 103,
+        "both_valid": 1.0,
+        "exact_agreement": 1.0,
+        "top1_agreement": 1.0,
+        "any_smiles_changed": 1.0,
+        "changed_smiles_fraction": 0.9370685005393743
+      }
+    },
+    "ensemble_agreement": {
+      "pair": {
+        "both_valid": 1.0,
+        "exact_agreement": 0.8938172043010753,
+        "top1_agreement": 0.8938172043010753
+      },
+      "rank": {
+        "both_valid": 1.0,
+        "exact_agreement": 0.3236245954692557,
+        "top1_agreement": 0.7119741100323624
+      }
+    },
+    "ensemble_diagnostics": {
+      "changed_smiles_fraction": 0.7481591197630131,
+      "first": {
+        "5": 512
+      },
+      "second": {
+        "5": 512
+      }
+    }
+  },
+  "identity_full_2026": {
+    "seed": 2026,
+    "subset": "full",
+    "raw": {
+      "queries": 4546,
+      "solutes": 124,
+      "missing_predictions": 0,
+      "by_task": {
+        "pair": {
+          "solutes": 124,
+          "queries": 3089,
+          "tau_defined_queries": null,
+          "tau_defined_solutes": null,
+          "pair_accuracy": 0.6675878337017751,
+          "nontie_pair_accuracy": 0.76133779849294,
+          "top1": null,
+          "rank_tau": null,
+          "regret": 0.10911621699786639,
+          "covered": 1.0
+        },
+        "rank": {
+          "solutes": 103,
+          "queries": 1457,
+          "tau_defined_queries": 1457,
+          "tau_defined_solutes": 103,
+          "pair_accuracy": null,
+          "nontie_pair_accuracy": null,
+          "top1": 0.7357856874321379,
+          "rank_tau": 0.5275909400395334,
+          "regret": 0.1585058360702844,
+          "covered": 1.0
+        }
+      }
+    },
+    "canonical": {
+      "queries": 4546,
+      "solutes": 124,
+      "missing_predictions": 0,
+      "by_task": {
+        "pair": {
+          "solutes": 124,
+          "queries": 3089,
+          "tau_defined_queries": null,
+          "tau_defined_solutes": null,
+          "pair_accuracy": 0.6774209499114366,
+          "nontie_pair_accuracy": 0.7687400851250693,
+          "top1": null,
+          "rank_tau": null,
+          "regret": 0.1097876671269522,
+          "covered": 1.0
+        },
+        "rank": {
+          "solutes": 103,
+          "queries": 1457,
+          "tau_defined_queries": 1457,
+          "tau_defined_solutes": 103,
+          "pair_accuracy": null,
+          "nontie_pair_accuracy": null,
+          "top1": 0.6884195012789428,
+          "rank_tau": 0.45765070656049206,
+          "regret": 0.18403807750236206,
+          "covered": 1.0
+        }
+      }
+    },
+    "consistency_accuracy": {
+      "raw": {
+        "queries": 512,
+        "solutes": 124,
+        "missing_predictions": 0,
+        "by_task": {
+          "pair": {
+            "solutes": 124,
+            "queries": 256,
+            "tau_defined_queries": null,
+            "tau_defined_solutes": null,
+            "pair_accuracy": 0.6868279569892473,
+            "nontie_pair_accuracy": 0.7743362831858407,
+            "top1": null,
+            "rank_tau": null,
+            "regret": 0.11095251893585176,
+            "covered": 1.0
+          },
+          "rank": {
+            "solutes": 103,
+            "queries": 256,
+            "tau_defined_queries": 256,
+            "tau_defined_solutes": 103,
+            "pair_accuracy": null,
+            "nontie_pair_accuracy": null,
+            "top1": 0.6941747572815534,
+            "rank_tau": 0.5025810256355736,
+            "regret": 0.1865476323624817,
+            "covered": 1.0
+          }
+        }
+      },
+      "canonical": {
+        "queries": 512,
+        "solutes": 124,
+        "missing_predictions": 0,
+        "by_task": {
+          "pair": {
+            "solutes": 124,
+            "queries": 256,
+            "tau_defined_queries": null,
+            "tau_defined_solutes": null,
+            "pair_accuracy": 0.6868279569892473,
+            "nontie_pair_accuracy": 0.7876106194690266,
+            "top1": null,
+            "rank_tau": null,
+            "regret": 0.10573778958242283,
+            "covered": 1.0
+          },
+          "rank": {
+            "solutes": 103,
+            "queries": 256,
+            "tau_defined_queries": 256,
+            "tau_defined_solutes": 103,
+            "pair_accuracy": null,
+            "nontie_pair_accuracy": null,
+            "top1": 0.6747572815533981,
+            "rank_tau": 0.45696430524675435,
+            "regret": 0.19163761849884,
+            "covered": 1.0
+          }
+        }
+      },
+      "ensemble_first": {
+        "queries": 512,
+        "solutes": 124,
+        "missing_predictions": 0,
+        "by_task": {
+          "pair": {
+            "solutes": 124,
+            "queries": 256,
+            "tau_defined_queries": null,
+            "tau_defined_solutes": null,
+            "pair_accuracy": 0.635752688172043,
+            "nontie_pair_accuracy": 0.7595870206489675,
+            "top1": null,
+            "rank_tau": null,
+            "regret": 0.13086606950814494,
+            "covered": 1.0
+          },
+          "rank": {
+            "solutes": 103,
+            "queries": 256,
+            "tau_defined_queries": 256,
+            "tau_defined_solutes": 103,
+            "pair_accuracy": null,
+            "nontie_pair_accuracy": null,
+            "top1": 0.616504854368932,
+            "rank_tau": 0.40647966569555793,
+            "regret": 0.2616009887162969,
+            "covered": 1.0
+          }
+        }
+      },
+      "ensemble_second": {
+        "queries": 512,
+        "solutes": 124,
+        "missing_predictions": 0,
+        "by_task": {
+          "pair": {
+            "solutes": 124,
+            "queries": 256,
+            "tau_defined_queries": null,
+            "tau_defined_solutes": null,
+            "pair_accuracy": 0.6706989247311828,
+            "nontie_pair_accuracy": 0.7935103244837757,
+            "top1": null,
+            "rank_tau": null,
+            "regret": 0.12480959529759796,
+            "covered": 1.0
+          },
+          "rank": {
+            "solutes": 103,
+            "queries": 256,
+            "tau_defined_queries": 256,
+            "tau_defined_solutes": 103,
+            "pair_accuracy": null,
+            "nontie_pair_accuracy": null,
+            "top1": 0.634304207119741,
+            "rank_tau": 0.4141696025117084,
+            "regret": 0.2540257856288784,
+            "covered": 1.0
+          }
+        }
+      }
+    },
+    "raw_agreement": {
+      "candidate_order/pair": {
+        "solutes": 124,
+        "both_valid": 1.0,
+        "exact_agreement": 0.8991935483870968,
+        "top1_agreement": 0.8991935483870968,
+        "any_smiles_changed": 0.0,
+        "changed_smiles_fraction": 0.0
+      },
+      "candidate_order/rank": {
+        "solutes": 103,
+        "both_valid": 1.0,
+        "exact_agreement": 0.4093851132686084,
+        "top1_agreement": 0.7718446601941746,
+        "any_smiles_changed": 0.0,
+        "changed_smiles_fraction": 0.0
+      },
+      "equivalent_smiles/pair": {
+        "solutes": 124,
+        "both_valid": 1.0,
+        "exact_agreement": 0.7594086021505375,
+        "top1_agreement": 0.7594086021505375,
+        "any_smiles_changed": 1.0,
+        "changed_smiles_fraction": 0.9171146953405017
+      },
+      "equivalent_smiles/rank": {
+        "solutes": 103,
+        "both_valid": 1.0,
+        "exact_agreement": 0.22815533980582525,
+        "top1_agreement": 0.6423948220064724,
+        "any_smiles_changed": 1.0,
+        "changed_smiles_fraction": 0.9370685005393743
+      }
+    },
+    "canonical_agreement": {
+      "candidate_order/pair": {
+        "solutes": 124,
+        "both_valid": 1.0,
+        "exact_agreement": 1.0,
+        "top1_agreement": 1.0,
+        "any_smiles_changed": 0.0,
+        "changed_smiles_fraction": 0.0
+      },
+      "candidate_order/rank": {
+        "solutes": 103,
+        "both_valid": 1.0,
+        "exact_agreement": 1.0,
+        "top1_agreement": 1.0,
+        "any_smiles_changed": 0.0,
+        "changed_smiles_fraction": 0.0
+      },
+      "equivalent_smiles/pair": {
+        "solutes": 124,
+        "both_valid": 1.0,
+        "exact_agreement": 1.0,
+        "top1_agreement": 1.0,
+        "any_smiles_changed": 1.0,
+        "changed_smiles_fraction": 0.9171146953405017
+      },
+      "equivalent_smiles/rank": {
+        "solutes": 103,
+        "both_valid": 1.0,
+        "exact_agreement": 1.0,
+        "top1_agreement": 1.0,
+        "any_smiles_changed": 1.0,
+        "changed_smiles_fraction": 0.9370685005393743
+      }
+    },
+    "ensemble_agreement": {
+      "pair": {
+        "both_valid": 1.0,
+        "exact_agreement": 0.8723118279569892,
+        "top1_agreement": 0.8723118279569892
+      },
+      "rank": {
+        "both_valid": 1.0,
+        "exact_agreement": 0.3446601941747573,
+        "top1_agreement": 0.7831715210355987
+      }
+    },
+    "ensemble_diagnostics": {
+      "changed_smiles_fraction": 0.7481591197630131,
+      "first": {
+        "5": 512
+      },
+      "second": {
+        "5": 512
+      }
+    }
+  },
+  "identity_full_42": {
+    "seed": 42,
+    "subset": "full",
+    "raw": {
+      "queries": 4546,
+      "solutes": 124,
+      "missing_predictions": 0,
+      "by_task": {
+        "pair": {
+          "solutes": 124,
+          "queries": 3089,
+          "tau_defined_queries": null,
+          "tau_defined_solutes": null,
+          "pair_accuracy": 0.6867865117332739,
+          "nontie_pair_accuracy": 0.7760594936239246,
+          "top1": null,
+          "rank_tau": null,
+          "regret": 0.09974261315447429,
+          "covered": 1.0
+        },
+        "rank": {
+          "solutes": 103,
+          "queries": 1457,
+          "tau_defined_queries": 1457,
+          "tau_defined_solutes": 103,
+          "pair_accuracy": null,
+          "nontie_pair_accuracy": null,
+          "top1": 0.7133014856716579,
+          "rank_tau": 0.48807396532330044,
+          "regret": 0.18644233296804757,
+          "covered": 1.0
+        }
+      }
+    },
+    "canonical": {
+      "queries": 4546,
+      "solutes": 124,
+      "missing_predictions": 0,
+      "by_task": {
+        "pair": {
+          "solutes": 124,
+          "queries": 3089,
+          "tau_defined_queries": null,
+          "tau_defined_solutes": null,
+          "pair_accuracy": 0.6923501385142042,
+          "nontie_pair_accuracy": 0.7922434396459654,
+          "top1": null,
+          "rank_tau": null,
+          "regret": 0.09403658508512108,
+          "covered": 1.0
+        },
+        "rank": {
+          "solutes": 103,
+          "queries": 1457,
+          "tau_defined_queries": 1457,
+          "tau_defined_solutes": 103,
+          "pair_accuracy": null,
+          "nontie_pair_accuracy": null,
+          "top1": 0.7299935338326803,
+          "rank_tau": 0.46863350903680956,
+          "regret": 0.17900349945832783,
+          "covered": 1.0
+        }
+      }
+    },
+    "consistency_accuracy": {
+      "raw": {
+        "queries": 512,
+        "solutes": 124,
+        "missing_predictions": 0,
+        "by_task": {
+          "pair": {
+            "solutes": 124,
+            "queries": 256,
+            "tau_defined_queries": null,
+            "tau_defined_solutes": null,
+            "pair_accuracy": 0.6948924731182795,
+            "nontie_pair_accuracy": 0.7876106194690266,
+            "top1": null,
+            "rank_tau": null,
+            "regret": 0.09907926283335274,
+            "covered": 1.0
+          },
+          "rank": {
+            "solutes": 103,
+            "queries": 256,
+            "tau_defined_queries": 256,
+            "tau_defined_solutes": 103,
+            "pair_accuracy": null,
+            "nontie_pair_accuracy": null,
+            "top1": 0.6941747572815534,
+            "rank_tau": 0.4750344082831311,
+            "regret": 0.2059983795064215,
+            "covered": 1.0
+          }
+        }
+      },
+      "canonical": {
+        "queries": 512,
+        "solutes": 124,
+        "missing_predictions": 0,
+        "by_task": {
+          "pair": {
+            "solutes": 124,
+            "queries": 256,
+            "tau_defined_queries": null,
+            "tau_defined_solutes": null,
+            "pair_accuracy": 0.7083333333333331,
+            "nontie_pair_accuracy": 0.8097345132743363,
+            "top1": null,
+            "rank_tau": null,
+            "regret": 0.0864853867681698,
+            "covered": 1.0
+          },
+          "rank": {
+            "solutes": 103,
+            "queries": 256,
+            "tau_defined_queries": 256,
+            "tau_defined_solutes": 103,
+            "pair_accuracy": null,
+            "nontie_pair_accuracy": null,
+            "top1": 0.7249190938511326,
+            "rank_tau": 0.45766549187027117,
+            "regret": 0.18834694837272434,
+            "covered": 1.0
+          }
+        }
+      },
+      "ensemble_first": {
+        "queries": 512,
+        "solutes": 124,
+        "missing_predictions": 0,
+        "by_task": {
+          "pair": {
+            "solutes": 124,
+            "queries": 256,
+            "tau_defined_queries": null,
+            "tau_defined_solutes": null,
+            "pair_accuracy": 0.6451612903225806,
+            "nontie_pair_accuracy": 0.7669616519174041,
+            "top1": null,
+            "rank_tau": null,
+            "regret": 0.11710200574789421,
+            "covered": 1.0
+          },
+          "rank": {
+            "solutes": 103,
+            "queries": 256,
+            "tau_defined_queries": 256,
+            "tau_defined_solutes": 103,
+            "pair_accuracy": null,
+            "nontie_pair_accuracy": null,
+            "top1": 0.605177993527508,
+            "rank_tau": 0.38485792901786897,
+            "regret": 0.2757950800420225,
+            "covered": 1.0
+          }
+        }
+      },
+      "ensemble_second": {
+        "queries": 512,
+        "solutes": 124,
+        "missing_predictions": 0,
+        "by_task": {
+          "pair": {
+            "solutes": 124,
+            "queries": 256,
+            "tau_defined_queries": null,
+            "tau_defined_solutes": null,
+            "pair_accuracy": 0.6438172043010753,
+            "nontie_pair_accuracy": 0.7684365781710915,
+            "top1": null,
+            "rank_tau": null,
+            "regret": 0.11378762928180383,
+            "covered": 1.0
+          },
+          "rank": {
+            "solutes": 103,
+            "queries": 256,
+            "tau_defined_queries": 256,
+            "tau_defined_solutes": 103,
+            "pair_accuracy": null,
+            "nontie_pair_accuracy": null,
+            "top1": 0.6310679611650486,
+            "rank_tau": 0.4203410543068194,
+            "regret": 0.26661569684375497,
+            "covered": 1.0
+          }
+        }
+      }
+    },
+    "raw_agreement": {
+      "candidate_order/pair": {
+        "solutes": 124,
+        "both_valid": 1.0,
+        "exact_agreement": 0.9153225806451613,
+        "top1_agreement": 0.9153225806451613,
+        "any_smiles_changed": 0.0,
+        "changed_smiles_fraction": 0.0
+      },
+      "candidate_order/rank": {
+        "solutes": 103,
+        "both_valid": 1.0,
+        "exact_agreement": 0.33980582524271846,
+        "top1_agreement": 0.7588996763754045,
+        "any_smiles_changed": 0.0,
+        "changed_smiles_fraction": 0.0
+      },
+      "equivalent_smiles/pair": {
+        "solutes": 124,
+        "both_valid": 1.0,
+        "exact_agreement": 0.7217741935483871,
+        "top1_agreement": 0.7217741935483871,
+        "any_smiles_changed": 1.0,
+        "changed_smiles_fraction": 0.9171146953405017
+      },
+      "equivalent_smiles/rank": {
+        "solutes": 103,
+        "both_valid": 1.0,
+        "exact_agreement": 0.2297734627831715,
+        "top1_agreement": 0.622977346278317,
+        "any_smiles_changed": 1.0,
+        "changed_smiles_fraction": 0.9370685005393743
+      }
+    },
+    "canonical_agreement": {
+      "candidate_order/pair": {
+        "solutes": 124,
+        "both_valid": 1.0,
+        "exact_agreement": 1.0,
+        "top1_agreement": 1.0,
+        "any_smiles_changed": 0.0,
+        "changed_smiles_fraction": 0.0
+      },
+      "candidate_order/rank": {
+        "solutes": 103,
+        "both_valid": 1.0,
+        "exact_agreement": 1.0,
+        "top1_agreement": 1.0,
+        "any_smiles_changed": 0.0,
+        "changed_smiles_fraction": 0.0
+      },
+      "equivalent_smiles/pair": {
+        "solutes": 124,
+        "both_valid": 1.0,
+        "exact_agreement": 1.0,
+        "top1_agreement": 1.0,
+        "any_smiles_changed": 1.0,
+        "changed_smiles_fraction": 0.9171146953405017
+      },
+      "equivalent_smiles/rank": {
+        "solutes": 103,
+        "both_valid": 1.0,
+        "exact_agreement": 1.0,
+        "top1_agreement": 1.0,
+        "any_smiles_changed": 1.0,
+        "changed_smiles_fraction": 0.9370685005393743
+      }
+    },
+    "ensemble_agreement": {
+      "pair": {
+        "both_valid": 1.0,
+        "exact_agreement": 0.875,
+        "top1_agreement": 0.875
+      },
+      "rank": {
+        "both_valid": 1.0,
+        "exact_agreement": 0.32200647249190933,
+        "top1_agreement": 0.7896440129449838
+      }
+    },
+    "ensemble_diagnostics": {
+      "changed_smiles_fraction": 0.7481591197630131,
+      "first": {
+        "5": 512
+      },
+      "second": {
+        "5": 512
+      }
+    }
+  }
+}

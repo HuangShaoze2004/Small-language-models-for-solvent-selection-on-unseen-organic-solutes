@@ -276,6 +276,25 @@ def versions() -> dict[str, str]:
     return result
 
 
+def fit_lightgbm(train: pd.DataFrame, val: pd.DataFrame, config: BaselineConfig, seed: int):
+    """Fit train-only molecular features and stop on validation regression loss."""
+    import lightgbm as lgb
+    features = MolecularFeatures(config).fit(train)
+    x_train, x_val = features.transform(train), features.transform(val)
+    model = lgb.LGBMRegressor(
+        objective="regression", n_estimators=config.n_estimators,
+        learning_rate=config.learning_rate, num_leaves=config.num_leaves,
+        min_child_samples=config.min_child_samples, subsample=config.subsample,
+        subsample_freq=1, colsample_bytree=config.colsample_bytree,
+        reg_lambda=config.reg_lambda, n_jobs=config.num_threads, random_state=seed,
+        deterministic=True, force_col_wise=True, verbosity=-1)
+    history: dict = {}
+    model.fit(x_train, train.logx.to_numpy(), eval_set=[(x_val, val.logx.to_numpy())],
+              callbacks=[lgb.early_stopping(config.early_stopping_rounds),
+                         lgb.log_evaluation(100), lgb.record_evaluation(history)])
+    return model, features, history, x_val
+
+
 def train_baseline(args: argparse.Namespace) -> None:
     config = load_config(args.config)
     if not 1 <= config.num_threads <= 12:
@@ -305,26 +324,13 @@ def train_baseline(args: argparse.Namespace) -> None:
             bundle = {"method": "nearest", "model": model}
             predictions, provenance = model.predict(val[FEATURE_COLUMNS])
         else:
-            import lightgbm as lgb
-            features = MolecularFeatures(config).fit(train)
-            x_train, x_val = features.transform(train), features.transform(val)
-            model = lgb.LGBMRegressor(
-                objective="regression", n_estimators=config.n_estimators,
-                learning_rate=config.learning_rate, num_leaves=config.num_leaves,
-                min_child_samples=config.min_child_samples, subsample=config.subsample,
-                subsample_freq=1, colsample_bytree=config.colsample_bytree,
-                reg_lambda=config.reg_lambda, n_jobs=config.num_threads, random_state=args.seed,
-                deterministic=True, force_col_wise=True, verbosity=-1)
-            history: dict = {}
-            model.fit(x_train, train.logx.to_numpy(), eval_set=[(x_val, val.logx.to_numpy())],
-                      callbacks=[lgb.early_stopping(config.early_stopping_rounds),
-                                 lgb.log_evaluation(100), lgb.record_evaluation(history)])
+            model, features, history, x_val = fit_lightgbm(train, val, config, args.seed)
             predictions, provenance = model.predict(x_val), pd.DataFrame(index=range(len(val)))
             bundle = {"method": "lightgbm", "model": model, "features": features}
             model.booster_.save_model(str(output / "model.txt"))
             write_json(output / "training_history.json", history)
             metadata["best_iteration"] = int(model.best_iteration_)
-            metadata["feature_count"] = int(x_train.shape[1])
+            metadata["feature_count"] = int(x_val.shape[1])
         joblib.dump(bundle, output / "model.joblib", compress=3)
         result = val[["record_id", "split"]].copy()
         result["pred_logx"] = predictions

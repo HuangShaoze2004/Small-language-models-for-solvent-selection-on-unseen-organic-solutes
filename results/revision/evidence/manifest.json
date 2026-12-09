@@ -1,0 +1,143 @@
+{
+  "scope": "Revision analyses on archived BigSolDB 2.0 cohorts and archived identity R-SFT predictions.",
+  "solvent_prior": {
+    "method": "Bradley\u2013Terry, every decisive comparison within training blocks",
+    "ridge": 1.0,
+    "unseen_score": 0.0,
+    "ties": "break by solvent SMILES, no TIE output",
+    "fit": {
+      "identity": {
+        "training_measurements": 81365,
+        "training_solvents": 188,
+        "decisive_training_comparisons": 135250,
+        "unseen_candidate_occurrences": 208,
+        "queries_with_unseen_solvent": 159,
+        "unseen_solvent_smiles": [
+          "BrCBr",
+          "Brc1ccccc1",
+          "C1COCCN1",
+          "CC(=O)CC(C)(C)O",
+          "CC(C)(C)N",
+          "CC(C)OCCO",
+          "CCCCOC(=O)C(C)O",
+          "CCCCOCC(O)CO",
+          "CCCCOP(=O)(OCCCC)OCCCC",
+          "CCOC(=O)OCC",
+          "CCOC(OCC)OCC",
+          "CCO[Si](OCC)(OCC)OCC",
+          "CN(C)c1ccccc1",
+          "COC(=O)C(C)O",
+          "ClC(Cl)C(Cl)Cl",
+          "O=C1CCCOC1"
+        ]
+      },
+      "scaffold": {
+        "training_measurements": 51931,
+        "training_solvents": 163,
+        "decisive_training_comparisons": 89816,
+        "unseen_candidate_occurrences": 225,
+        "queries_with_unseen_solvent": 164,
+        "unseen_solvent_smiles": [
+          "BrCBr",
+          "Brc1ccccc1",
+          "C1COCCN1",
+          "CC(=O)CC(C)(C)O",
+          "CC(C)(C)N",
+          "CC(C)CC(C)(C)C",
+          "CC(C)OCCO",
+          "CCCCOC(=O)C(C)O",
+          "CCCCOCC(O)CO",
+          "CCCCOP(=O)(OCCCC)OCCCC",
+          "CCCOCCC",
+          "CCOC(=O)OCC",
+          "CCOC(OCC)OCC",
+          "CCO[Si](OCC)(OCC)OCC",
+          "CN(C)c1ccccc1",
+          "COC(=O)C(C)O",
+          "ClC(Cl)C(Cl)Cl",
+          "O=C1CCCCCO1",
+          "O=C1CCCOC1"
+        ]
+      }
+    }
+  },
+  "random": {
+    "pair": "Uniform over A, B, TIE",
+    "rank": "Uniform over candidate permutations",
+    "rank_hit": "Fraction of candidates within 0.1 dex of the measured best",
+    "rank_regret": "Maximum minus mean measured log mole fraction"
+  },
+  "macro_order": [
+    "query within physical condition",
+    "condition within solute",
+    "solute"
+  ],
+  "bootstrap": {
+    "unit": "solute",
+    "seed": 20261025,
+    "repetitions": 10000
+  },
+  "prior_slices": {
+    "pair": "Measured ties, agreement with decisive order, and reversal of decisive order.",
+    "rank": "Prior top solvent within 0.1 dex of best or not, plus any decisive inversion within the full prior order."
+  },
+  "tail": "Top decile of identity ranking questions by mean regret across archived seeds, ties by query ID.",
+  "archived_seeds": [
+    17,
+    42,
+    2026
+  ],
+  "missing_property_seeds": {},
+  "software": {
+    "python": "3.11.18",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "rdkit": "2025.9.1",
+    "pyarrow": "21.0.0"
+  },
+  "input_sha256": {
+    ".tmp/revision/property_runs/identity_full_chemprop_17/metrics.json": "cf682ea869b2f5a2347ecafc44fb781cd052a183e6082702ee6a2de5c259d3c2",
+    ".tmp/revision/property_runs/identity_full_chemprop_17/per_query.parquet": "5f110a12402533d3b56e9147aebaf4a9c5ddcdc6338a63ac894eb3be9ccd2b0a",
+    ".tmp/revision/property_runs/identity_full_chemprop_2026/metrics.json": "91613cdcc737bb815d92ea14aed0c0b22ad424fb27f79a828b5ebc09c3ff482e",
+    ".tmp/revision/property_runs/identity_full_chemprop_2026/per_query.parquet": "7f7e266d62a4f59ca5d95073e7fb10053e73bcc1c1f120fd6e2454a2d6402cd8",
+    ".tmp/revision/property_runs/identity_full_chemprop_42/metrics.json": "f7f1dae76b79a96bfc50598113b63f92dbfb83bd2ef24fcc66be7e8424838501",
+    ".tmp/revision/property_runs/identity_full_chemprop_42/per_query.parquet": "613f12ec51d8eeebaf26f081583fb0460bd83e0e4558125c209b3558cd8148a8",
+    ".tmp/revision/property_runs/identity_full_lightgbm_17/metrics.json": "b0839bfdeecb1b6604b98f99082b645862df7e7a79215d74346d267f8942855e",
+    ".tmp/revision/property_runs/identity_full_lightgbm_17/per_query.parquet": "f3b5923a0bca10f946da726c77cff1f3de085509cc7e8a69d1078480634c4e0c",
+    ".tmp/revision/property_runs/identity_full_lightgbm_2026/metrics.json": "6c66120ef7125d1112bc709a8db9541d1d3d431a362e405d9d1d4dbe8334a772",
+    ".tmp/revision/property_runs/identity_full_lightgbm_2026/per_query.parquet": "2ab95deca2f1faacc8bc2a1225f4e1ecfb0509202a5d472232179cc16f1ebe18",
+    ".tmp/revision/property_runs/identity_full_lightgbm_42/metrics.json": "dcad08c86fcd4c00abf1adbfe9eeedfce4c619d1b503dc92b2c611a81dc0987e",
+    ".tmp/revision/property_runs/identity_full_lightgbm_42/per_query.parquet": "3db9c9b4afc89cdc454e88fd5dd0a3808651abb17db475d1ce1df7733751fca3",
+    "artifacts/audit/dualqa/independent_final_scores_v1.json": "13b0d7885df9af9f2719e07c0f08bc308bc36e3660728aac9b014133d7795583",
+    "artifacts/audit/source_discrepancy/training_archive_check/all_training_matches.csv": "0351f4092f94b16d6f66816edf2d78cd1b415c8b0f382319827dddd498ae08a2",
+    "artifacts/audit/source_discrepancy/training_archive_check/training_discrepancies.csv": "1c5c5dd83979ba8ad9a135ab39c52064f1bf8cfce96d61ea22f18c9bdd93aef1",
+    "artifacts/audit/sourceqa/quarantined_records.csv": "855afa52026178589560a34007fc8ec14dc8d2b0603413efb74b4450d3797257",
+    "artifacts/runs_sourceqa/sourceqa_identity_qwen_rag_17_condition_test/predictions.jsonl": "a59e014b04eab9ca1d3028dee842929c0a509e2bce9ae5cc949f257f1cdb4d3e",
+    "artifacts/runs_sourceqa/sourceqa_identity_qwen_rag_2026_condition_test/predictions.jsonl": "cceaf0049d17a160468743ec2a1a194808c5b0412fa0c19ec3dc0a84dcb32723",
+    "artifacts/runs_sourceqa/sourceqa_identity_qwen_rag_42_condition_test/predictions.jsonl": "22ef6a00af98219b2bf382b082247b97b598614e714485016f85ed64b191dce0",
+    "configs/error_analysis.yaml": "ebe28158c58924e29d70013b6bbaad206c01188c48777bb39ac9c90e5a02946e",
+    "configs/study_registry_dualqa_v2.json": "33fa308b9b00f3525ceb4aa833463a75072fd3be2b2ebb1617a55bfab86560a4",
+    "data/processed/sourceqa/measurements.parquet": "0acdf743c18904287e897df78955ead12ac1a880a60932e4449d0b2dc83fa423",
+    "data/processed/strictqa/measurements_scaffold.parquet": "5a5bc07f9396fa0a52c061c84126572cc96795eb73f0d9235d1796b1510a9040",
+    "data/splits/sourceqa/identity.csv": "c8a06d85a9a5e29babf6e6df3ba46e2be1fb4c5131ef75ea55de0c2bb4685a39",
+    "data/splits/strictqa/scaffold.csv": "ea9e0d49e8aa15e2fbcaa1f9f9a3bb42a2f207e6373903173b6f18db3c347cbd",
+    "data/views/sourceqa/identity/test_queries.jsonl": "bac0c33a42836bd8347c062b062da03b59f6e130757db8f2b6580f02fb55247d",
+    "data/views/sourceqa/identity/train_queries.jsonl": "cfa2abc238dc74cdc0c1fd9dcd061447028fab28bc5afd0d45cd8496e5531404",
+    "data/views/strictqa/scaffold/test_queries.jsonl": "bac0c33a42836bd8347c062b062da03b59f6e130757db8f2b6580f02fb55247d",
+    "data/views/strictqa/scaffold/train_queries.jsonl": "3093f64c8ffc16a121eaa4340e891b008c8a6a2c143474b479d33f23b60e7902"
+  },
+  "script_sha256": "02b2a7cd24510a52484294f2ee494e67ab910683d1c1516e75a1e4507d86cbe5",
+  "output_sha256": {
+    "chemistry_regret_cases.csv": "855ef1bddb6b06402de58d69dd0a0bb73df32f228abcf7f228afd61607c1a6f2",
+    "chemistry_regret_tail.csv": "626a57eb42d95ba4511f172363f761f60c7e1c24b0b5ca4469904bacf97864b9",
+    "doi_overlap.csv": "d46f19477042ac1b9e3e2c2d5f84455623c212ccd4585c38e7e7b0719791e819",
+    "doi_retrieval_overlap.csv": "b85593016520f8d86b72fa68e13a38d9a67f35099415397b784935a2e762238e",
+    "doi_supervision_overlap.csv": "1a74bb258c156351708e4fc1d108520466b0f57296fe2c080c28154f662fe50c",
+    "performance.csv": "4769ac4deaca66bde005911aaf2d7117ab39854a8557bc561bcfeb6c55568560",
+    "prior_departures.csv": "053e063f7de8b33cb1eb9cf6f622e9723d51dd11b828f9c52cfff5cc040ca1a3",
+    "prior_scores.csv": "f4cb670d30f4d19405d2352e01bdd0b8252b0eb2d4449e7139956d8fa133384f",
+    "property_departures.csv": "88a380b61b423402a13d232786a03cdb6af428e5739008bef6200b80e82cdb24",
+    "quarantine.csv": "c1f4b6486fbf4c779ca81e2d8499255a5a7506c7db89ce92c6780e08ee10a2a0"
+  }
+}

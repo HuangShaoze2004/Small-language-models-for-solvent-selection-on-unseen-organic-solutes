@@ -1,0 +1,19 @@
+source_doi,removed_records,matched_records,flagged_records,min_signed_dex,max_signed_dex,pattern
+10.1016/j.fluid.2018.03.021,90,90,45,-1.0000000000000004,-0.9999999999999996,Approximately -1 dex among flagged matches
+10.1016/j.jct.2012.11.021,60,58,1,-0.3264117268529385,-0.3264117268529385,One matched value exceeds 0.3 dex
+10.1016/j.jct.2014.08.012,24,22,22,-0.9615478874430844,0.9615478874430844,Opposite signs across solvent series
+10.1016/j.jct.2014.11.011,10,10,10,-3.0000000000000004,-3.0,Approximately -3 dex among flagged matches
+10.1016/j.tca.2019.178431,10,10,10,-1.9952011171182311,1.9952011171182311,Opposite signs across solvent series
+10.1021/acs.jced.5b00565,30,30,6,-2.0000000000000004,-2.0,Approximately -2 dex among flagged matches
+10.1021/acs.jced.9b00286,96,96,18,2.0,2.0,Approximately +2 dex among flagged matches
+10.1021/acs.jced.9b00406,105,105,105,-3.0000000000000004,-3.0,Approximately -3 dex among flagged matches
+10.1021/je100964a,72,72,10,-2.0,-2.0,Approximately -2 dex among flagged matches
+10.1021/je101168w,60,60,5,-2.0000000000000004,-2.0,Approximately -2 dex among flagged matches
+10.1021/je400246s,76,76,9,-2.0,-2.0,Approximately -2 dex among flagged matches
+10.1021/je4011097,25,25,25,-1.0000000000000004,-0.9999999999999998,Approximately -1 dex among flagged matches
+10.1021/je500068b,42,42,1,0.3340302557669066,0.3340302557669066,One matched value exceeds 0.3 dex
+10.1021/je5001654,14,14,7,2.0,2.0000000000000004,Approximately +2 dex among flagged matches
+10.1021/je500437m,66,66,11,-2.0,-2.0,Approximately -2 dex among flagged matches
+10.1021/je700404u,47,47,9,-3.0,-3.0,Approximately -3 dex among flagged matches
+10.1021/je900401z,48,48,16,-1.0003758498563469,-0.9997753068078344,Approximately -1 dex among flagged matches
+10.1021/je9008427,44,44,1,-0.3726954512419085,-0.3726954512419085,One matched value exceeds 0.3 dex

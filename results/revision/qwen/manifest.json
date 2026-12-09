@@ -1,0 +1,18 @@
+{
+  "test_queries": 4546,
+  "consistency_queries": 512,
+  "identical_prompts": 1024,
+  "implementation_sha256": "f3760967bce55221abb849a69002666e78a69926c393851789cf924bc416fb8e",
+  "files": {
+    "data/views/sourceqa/identity/test_queries.jsonl": "bac0c33a42836bd8347c062b062da03b59f6e130757db8f2b6580f02fb55247d",
+    "artifacts/runs_revision_qwen/control_inputs/canonical_queries.jsonl": "af903b01581dbcd6fea32d59f63962206e1338c390c26bc815ccfde8f5149200",
+    "artifacts/runs_revision_qwen/control_inputs/canonical_mapping.jsonl": "e4d335650970a1a4ea081b077d7105c405cb44da71e956f5d8362c0e0876c321",
+    "artifacts/runs_revision_qwen/control_inputs/variant_queries.jsonl": "5c7a5d5d12683c15ca9bca0db289036418f49b1923d9c022115fc72b73a335c6",
+    "artifacts/runs_revision_qwen/control_inputs/ensemble_mapping.jsonl": "b6bdc2451c035949e433757b0c36f3b28fcc3c963beab0432e2cf19986bbef4a",
+    "artifacts/runs_revision_qwen/control_inputs/canonical_prompt_audit.jsonl": "7aa17b90c0afe297c1bec8c2bc9d49a77021b3760974fe40032a978d1d9b1b5a",
+    "artifacts/runs_revision_qwen/control_inputs/consistency/manifest.json": "695fbe4db0225bfa8860e99f811d2ba86103c1c4adf607bd5c9dc789a8398280",
+    "artifacts/runs_revision_qwen/control_inputs/consistency/base_queries.jsonl": "15be65a42145e165314edf418f0560686ca1f47d2bcb1e94d665e686deda7007",
+    "artifacts/runs_revision_qwen/control_inputs/consistency/mapping.jsonl": "4ca6c4483e8e30fd4f4b7dfa15fac6b9b947f0ca8081a4ff29fa610d93641d6a",
+    "artifacts/runs_revision_qwen/control_inputs/consistency/transformed_queries.jsonl": "72587d9cc7ef099cbb12aa9461807b409a48ec0b729e0b776ca87df7084f41fa"
+  }
+}
