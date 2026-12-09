@@ -901,7 +901,7 @@ input invariance under these transformations."""
     subset_raw = averaged_triple([r["consistency_accuracy"]["raw"] for r in full])
     subset_canon = averaged_triple([r["consistency_accuracy"]["canonical"] for r in full])
     ensemble = averaged_triple([r["consistency_accuracy"][mode] for r in full for mode in ("ensemble_first", "ensemble_second")])
-    subject = "new RTX 3090 fits" if len(full) != 1 else "new RTX 3090 fit"
+    subject = "supplemental Qwen fits" if len(full) != 1 else "supplemental Qwen fit"
     put(generated, "revision-consistency-summary.tex", fr"""
 For the {len(full)} {subject}, the original and transformed inputs produced
 identical canonical prompts after retrieval ({canonical_audit_count():,}
@@ -933,7 +933,7 @@ Supplementary Information reports the complete comparison.
         with (generated / "revision-training-main.tex").open("a", encoding="utf-8") as handle:
             handle.write(fr"""
 
-For the new RTX 3090 Qwen fits, the full-bank and 732-solute models retained
+For the supplemental Qwen experiments, the full-bank and 732-solute models retained
 the 10,000-question budget per fit. Their best-solvent hit rates were
 {pct(full_values[1])} and {pct(smaller_values[1])}, respectively. The 732-solute control
 changes the training question distribution and retrieval bank together.
@@ -975,18 +975,18 @@ and regret.
         "agreement. Invalid outputs count as disagreements. Canonicalized equivalent prompts reuse the same greedy decode.",
     )
     return r"""
-\subsection{RTX 3090 refits and input controls}
-The original learned weights were unavailable for the revision. We
-downloaded the same public Qwen revision and fitted new adapters on a
-single RTX 3090. The full and 732-solute arms use the same revision
+\subsection{Supplemental Qwen training and input controls}
+For the supplemental controls, we fitted adapters from the same pinned
+public Qwen backbone using one NVIDIA GeForce RTX 3090. The full and
+732-solute arms use the same revision
 training schedule and backbone, with 625 optimizer updates and validation checks every 125 updates.
 Checkpoint selection uses validation teacher-forced loss. Greedy
 generation used a nominal batch size of 12 throughout the revision
 and four in the original runs. A short development-only check found
 that batch size could change some decoded answers, so the fixed
 batch setting forms part of the reporting scope of each experiment.
-The original RTX 4090 results remain listed in Section S7. The refits
-are new experiments on an existing benchmark.
+Section S7 reports the original results. The supplemental experiments use
+the existing benchmark.
 
 For canonical inference, structures are converted to canonical isomeric
 SMILES and candidates are sorted by canonical identity before retrieval
